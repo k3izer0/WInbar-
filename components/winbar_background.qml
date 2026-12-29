@@ -6,8 +6,12 @@ import QtQuick
 import Quickshell
 import QtQuick.Shapes
 import QtQuick.Shapes.DesignHelpers 6.11
+import Quickshell.Wayland
 
 PanelWindow {
+    
+    WlrLayershell.namespace: "quickshell:winbar"
+
     anchors {
         top: true
         left: true
@@ -37,7 +41,8 @@ PanelWindow {
                 width: 50
                 height: 48
                 radius: 10
-                color: "#101416"
+                color: "#66101416"
+                
 
                 Rectangle {
                     width: 33

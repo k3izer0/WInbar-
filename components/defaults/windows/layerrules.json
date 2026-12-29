@@ -1,0 +1,12 @@
+{
+"enable" : true,
+"rules" : [
+ {
+
+"namespace": "quickshell:winbar",
+"blur": true,
+"ignoreAlpha": 0.6
+
+  }
+ ]
+}

@@ -14,6 +14,8 @@ Item {
 
     Text {
 
+        id: icons
+
         text: muted ? "volume_off" : vol <= 50 ? "volume_down" : "volume_up"
         anchors.left : parent.left
         anchors.leftMargin: 3
@@ -28,6 +30,7 @@ Item {
         "opsz": 16
         }
 
+        
     }
 
     Text {
