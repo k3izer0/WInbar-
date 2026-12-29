@@ -5,7 +5,7 @@
 
 "namespace": "quickshell:winbar",
 "blur": true,
-"ignoreAlpha": 0.6
+"ignoreAlpha": 0.3
 
   }
  ]

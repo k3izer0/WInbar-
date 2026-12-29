@@ -13,7 +13,7 @@ Text {
 
     text: Qt.formatDateTime(clock.date, "HH:mm:ss")
 
-    color: "#fbde80"
+    color: '#bcd6ff'
     font.pixelSize: 20
     font.family: "Consolasr"
     font.bold: true

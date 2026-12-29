@@ -41,15 +41,10 @@ PanelWindow {
                 width: 50
                 height: 48
                 radius: 10
-                color: "#66101416"
+                color: "#CC101416"
                 
 
-                Rectangle {
-                    width: 33
-                    height: 38
-                    anchors.centerIn: parent
-                    radius: 7
-                    color: '#242729'
+                
 
                     Text {
 
@@ -64,7 +59,7 @@ PanelWindow {
                         "GRAD": 200,
                         "opsz": 16
                         }
-                        color: '#ffe6bc'
+                        color: '#bcd6ff'
                         anchors.centerIn: parent
 
                         rotation: 0
@@ -90,20 +85,20 @@ PanelWindow {
                         }
                     }
                 }
-            }
+            
 
             Rectangle {
                 width: 230
                 height: 48
                 radius: 10
-                color: "#101416"
+                color: "#CC101416"
             }
 
             Rectangle {
                 width: 200
                 height: 48
                 radius: 10
-                color: "#101416"
+                color: "#CC101416"
             }
         }
 
@@ -116,7 +111,7 @@ PanelWindow {
                 width: 330
                 height: 48
                 radius: 10
-                color: "#101416"
+                color: "#CC101416"
 
                 Winbar_Clock {
 
@@ -141,10 +136,10 @@ PanelWindow {
             spacing: 5
 
             Rectangle {
-                width: 50
+                width: 55
                 height: 48
-                radius: 10
-                color: "#101416"
+                radius: 12
+                color: "#CC101416"
                 
             }
 
@@ -152,7 +147,7 @@ PanelWindow {
                 width: 350
                 height: 48
                 radius: 10
-                color: "#101416"
+                color: "#CC101416"
                 
                 RectangleShape {
                     width: 90
@@ -169,7 +164,7 @@ PanelWindow {
                         x2: 90
                         y2: 37
 
-                        GradientStop { position: 0.0; color: "#FFB02E"}
+                        GradientStop { position: 0.0; color: '#2e77ff'}
                         GradientStop { position: 1.0; color: "#ffffff"}
                     }
                 }
@@ -190,7 +185,7 @@ PanelWindow {
                     x2: 90
                     y2: 37
 
-                    GradientStop { position: 0.0; color: "#FF9F43" }
+                    GradientStop { position: 0.0; color: '#4369ff' }
                     GradientStop { position: 1.0; color: "#ffffff" }
 
                     }
@@ -209,7 +204,7 @@ PanelWindow {
                             x2: 65
                             y2: 37
 
-                            GradientStop { position: 0.0; color: '#FFB02E' }
+                            GradientStop { position: 0.0; color: '#5b2eff' }
                             GradientStop { position: 1.0; color: "#ffffff"}
                         }
 
@@ -233,10 +228,12 @@ PanelWindow {
                             x2: 65
                             y2: 37
 
-                            GradientStop { position: 0.0; color: '#E8B04A' }
+                            GradientStop { position: 0.0; color: '#4ae8bb' }
                             GradientStop { position: 1.0; color: "#ffffff"}
                         }
-                        
+                        Winbar_Battery {
+                            anchors.fill: parent
+                        }
                     }
                     
                 }
