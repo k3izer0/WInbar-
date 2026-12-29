@@ -19,7 +19,7 @@ Item {
         if (percentage <= 40 && percentage >= 20) return "battery_3_bar";
         if (percentage <= 20 && percentage >= 10) return "battery_2_bar";
         if (percentage <= 10 && percentage > 0) return "battery_1_bar";
-        if (percentage == 0) return "bolt_boost"; //pc fallback
+        if (percentage == 0) return "battery_full"; //pc fallback
         else return "battery_full";
     }
 
@@ -27,25 +27,21 @@ Item {
         text: battery.icons
         font.family: "Material Symbols Rounded"
         anchors.left: parent.left
-        anchors.leftMargin: 2
-        y: 5
-        font.pixelSize: 21
-        font.variableAxes: {
-        "FILL": 1.0,
-        "wght": 600,
-        "GRAD": 200,
-        "opsz": 2
-        }
+        anchors.leftMargin: -1
+        y: 7
+        font.pixelSize: 20
+        
 
     Text {
         id: percent
 
         text: battery.percentage === 0 ? "100%" : battery.percentage + "%"
         anchors.centerIn: parent
-        anchors.horizontalCenterOffset: 29
+        anchors.horizontalCenterOffset: 30.5
         font.family: "jetBrains Mono"
         font.pixelSize: 14
         font.weight: Font.DemiBold
+        font.letterSpacing: 1
     }
     }
 }

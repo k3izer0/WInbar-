@@ -15,6 +15,7 @@ Text {
 
     color: '#bcd6ff'
     font.pixelSize: 20
-    font.family: "Consolasr"
-    font.bold: true
+    font.family: "jetBrains Mono"
+    font.weight: Font.DemiBold
+    font.letterSpacing: 1
 }
