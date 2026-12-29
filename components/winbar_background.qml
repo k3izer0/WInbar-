@@ -33,15 +33,15 @@ PanelWindow {
     anchors.horizontalCenter: parent.horizontalCenter
     topLeftRadius: 0
     topRightRadius: 0
-    bottomLeftRadius: 15
-    bottomRightRadius: 15
+    bottomLeftRadius: 17
+    bottomRightRadius: 17
     fillColor: "#CC040d0d"
 
     Rectangle {
         
         anchors.horizontalCenter: parent.horizontalCenter
         anchors.verticalCenter: parent.verticalCenter
-        anchors.verticalCenterOffset: 1
+        anchors.verticalCenterOffset: 0
         width: 1250
         color: "transparent"
 
@@ -185,8 +185,8 @@ PanelWindow {
                         x2: 90
                         y2: 37
 
-                        GradientStop { position: 0.0; color: '#2e77ff'}
-                        GradientStop { position: 1.0; color: "#ffffff"}
+                        GradientStop { position: 0.0; color: '#86a3d4'}
+                        GradientStop { position: 1.0; color: '#86a3d4'}
                     }
 
                     Winbar_Battery {
@@ -210,8 +210,8 @@ PanelWindow {
                     x2: 90
                     y2: 37
 
-                    GradientStop { position: 0.0; color: '#4369ff' }
-                    GradientStop { position: 1.0; color: "#ffffff" }
+                    GradientStop { position: 0.0; color: '#86a3d4' }
+                    GradientStop { position: 1.0; color: "#86a3d4" }
 
                     }
 
@@ -234,7 +234,7 @@ PanelWindow {
                             x2: 65
                             y2: 37
 
-                            GradientStop { position: 0.0; color: '#5b2eff' }
+                            GradientStop { position: 0.0; color: '#86a3d4' }
                             GradientStop { position: 1.0; color: "#ffffff"}
                         }
 
@@ -255,7 +255,7 @@ PanelWindow {
                             x2: 65
                             y2: 37
 
-                            GradientStop { position: 0.0; color: '#4ae8bb' }
+                            GradientStop { position: 0.0; color: '#86a3d4' }
                             GradientStop { position: 1.0; color: "#ffffff"}
                         }
                         
