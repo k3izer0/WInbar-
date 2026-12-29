@@ -41,7 +41,7 @@ PanelWindow {
                 width: 50
                 height: 48
                 radius: 10
-                color: "#CC101416"
+                color: "#CC040d0d"
                 
 
                 
@@ -91,14 +91,18 @@ PanelWindow {
                 width: 230
                 height: 48
                 radius: 10
-                color: "#CC101416"
+                color: "#CC040d0d"
+
+                Winbar_Workspaces {
+                    
+                }
             }
 
             Rectangle {
                 width: 200
                 height: 48
                 radius: 10
-                color: "#CC101416"
+                color: "#CC040d0d"
             }
         }
 
@@ -111,7 +115,7 @@ PanelWindow {
                 width: 330
                 height: 48
                 radius: 10
-                color: "#CC101416"
+                color: "#CC040d0d"
 
                 Winbar_Clock {
 
@@ -139,7 +143,7 @@ PanelWindow {
                 width: 55
                 height: 48
                 radius: 12
-                color: "#CC101416"
+                color: "#CC040d0d"
                 
             }
 
@@ -147,7 +151,7 @@ PanelWindow {
                 width: 350
                 height: 48
                 radius: 10
-                color: "#CC101416"
+                color: "#CC040d0d"
                 
                 RectangleShape {
                     width: 90
