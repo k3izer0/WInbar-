@@ -23,12 +23,12 @@ Row {
             width: isActive ? 35 : 20
             height: isActive ? 20 : 20
             radius: isActive ? 10 : 999
-            color: isActive ? "#2b90e8" : "#24263d"
-            border.color: "transparent"
+            color: isActive ? "#bcd6ff" : '#505a6b'
+            border.color: "Transparent"
             anchors.verticalCenter: parent.verticalCenter
 
             Behavior on width {
-                NumberAnimation {duration: 160; easing.type: Easing.OutQuint}
+                NumberAnimation {duration: 240; easing.type: Easing.OutBack}
             }
         }
     }
