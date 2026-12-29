@@ -191,7 +191,7 @@ PanelWindow {
                     }
 
                     RectangleShape {
-                        width: 65
+                        width: 75
                         height: 37
                         radius: 7
                         y: 0
@@ -207,14 +207,19 @@ PanelWindow {
                             GradientStop { position: 0.0; color: '#FFB02E' }
                             GradientStop { position: 1.0; color: "#ffffff"}
                         }
+
+                        Winbar_Volume {
+
+                            anchors.fill: parent
+                        }
                     }
 
                     RectangleShape {
-                        width: 75
+                        width: 65
                         height: 37
                         radius: 7
                         y: 0
-                        x: 165
+                        x: 175
                         strokeColor : "transparent"
 
                         fillGradient: LinearGradient {
@@ -226,21 +231,7 @@ PanelWindow {
                             GradientStop { position: 0.0; color: '#E8B04A' }
                             GradientStop { position: 1.0; color: "#ffffff"}
                         }
-
-                        Winbar_Volume {
-
-                            anchors.fill: parent
-
-                            Text {
-                                
-                                color: "#ffe6bc"
-                                font.family: "Material Symbols Rounded"
-                                font.pixelSize: 35
-                                y: -2
-                                x: 2
-                                
-                            }
-                        }
+                        
                     }
                     
                 }

@@ -14,7 +14,7 @@ Item {
 
     Text {
 
-        text: muted ? "volume_off" : "volume_up"
+        text: muted ? "volume_off" : vol <= 50 ? "volume_down" : "volume_up"
         anchors.left : parent.left
         anchors.leftMargin: 3
         anchors.verticalCenter: parent.verticalCenter
@@ -41,5 +41,8 @@ Item {
 
     }
     
+    PwObjectTracker {
+        objects: [root.sink]
+    }
 
 }
