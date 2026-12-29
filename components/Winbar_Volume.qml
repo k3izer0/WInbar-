@@ -1,0 +1,45 @@
+import Quickshell
+import Quickshell.Services.Pipewire
+import QtQuick
+import QtQuick.Controls
+
+Item {
+    id: audioInfo
+
+    property var sink: Pipewire.defaultAudioSink
+
+    readonly property bool ready: sink && sink.ready 
+    readonly property bool muted: sink && sink.ready ? sink.audio.muted : false
+    readonly property int vol: ready ? Math.round(sink.audio.volume * 100) : 0
+
+    Text {
+
+        text: muted ? "volume_off" : "volume_up"
+        anchors.left : parent.left
+        anchors.leftMargin: 3
+        anchors.verticalCenter: parent.verticalCenter
+        color: "#080606"
+        font.family: "Material Symbols Rounded"
+        font.pixelSize: 22
+        font.variableAxes: {
+        "FILL": 1.0,
+        "wght": 500,
+        "GRAD": 200,
+        "opsz": 16
+        }
+
+    }
+
+    Text {
+        text: vol + "%"
+        x: 26
+        y: 10
+        color: "#080606"
+        font.family: "jetBrains Mono"
+        font.pixelSize: 14
+        font.weight: Font.DemiBold
+
+    }
+    
+
+}
