@@ -27,7 +27,7 @@ Item {
         text: battery.icons
         font.family: "Material Symbols Rounded"
         anchors.left: parent.left
-        anchors.leftMargin: -1
+        anchors.leftMargin: 7
         y: 7
         font.pixelSize: 20
         
@@ -37,7 +37,7 @@ Item {
 
         text: battery.percentage === 0 ? "100%" : battery.percentage + "%"
         anchors.centerIn: parent
-        anchors.horizontalCenterOffset: 30.5
+        anchors.horizontalCenterOffset: 38
         font.family: "jetBrains Mono"
         font.pixelSize: 14
         font.weight: Font.DemiBold

@@ -18,7 +18,7 @@ Item {
 
         text: muted ? "volume_off" : vol <= 50 ? "volume_down" : "volume_up"
         anchors.left : parent.left
-        anchors.leftMargin: 2
+        anchors.leftMargin: 7
         anchors.verticalCenter: parent.verticalCenter
         color: "#080606"
         font.family: "Material Symbols Rounded"
@@ -35,7 +35,7 @@ Item {
 
     Text {
         text: vol + "%"
-        x: 24.5
+        x: 35
         y: 10
         color: "#080606"
         font.family: "jetBrains Mono"
