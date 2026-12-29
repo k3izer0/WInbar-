@@ -19,22 +19,29 @@ PanelWindow {
     }
 
     margins {
-        top: 8
+        top: -6
     }
 
     color: "transparent"
-    height: 48
+    height: 70
 
-    Rectangle {
+    RectangleShape {
 
-    anchors.fill: parent
-    width: 140
-    color: "#CC040d0d"
+    width: parent.width - 1290
+    height: 70
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    topLeftRadius: 0
+    topRightRadius: 0
+    bottomLeftRadius: 15
+    bottomRightRadius: 15
+    fillColor: "#CC040d0d"
 
     Rectangle {
         
         anchors.horizontalCenter: parent.horizontalCenter
         anchors.verticalCenter: parent.verticalCenter
+        anchors.verticalCenterOffset: 1
         width: 1250
         color: "transparent"
 
