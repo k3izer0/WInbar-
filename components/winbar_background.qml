@@ -136,18 +136,19 @@ PanelWindow {
 
                 Winbar_Clock {
 
-                    x: 85
+                    x: 160
                     y: 4
                 }
 
                 Winbar_Date {
-                    x: 85
+                    x: 160
                     y: 25
                 }
 
                 Winbar_Youtube {
-                    x: -145
+                    x: -115
                     y: 15
+                    
                 }
             }
 
@@ -249,7 +250,23 @@ PanelWindow {
                        
                     }
 
+                    
                     RectangleShape {
+
+                        Text {
+                        text: "bluetooth"
+                        font.family: "Material Symbols Rounded"
+                        color: '#000000'
+                        x:20
+                        y: 2
+                        font.pixelSize : 27
+                        font.variableAxes: {
+                        "FILL": 1.0,
+                        "wght": 500,
+                        "GRAD": 200,
+                        "opsz": 16
+                        }
+                      }
                         width: 65
                         height: 37
                         radius: 7

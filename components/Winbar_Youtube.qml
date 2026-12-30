@@ -38,7 +38,7 @@ Item {
         text: root.player?.isPlaying ? "pause" : "play_arrow"
         font.family: "Material Symbols Rounded"
         color: "#ffffff"
-        x: 210
+        x: 225
         y: -5
         font.pixelSize : 23
         font.variableAxes: {
@@ -62,6 +62,57 @@ Item {
             }
         }
     }
+
+    Text {
+        text: "skip_previous"
+        font.family: "Material Symbols Rounded"
+        color: "#ffffff"
+        x: 205
+        y: -5
+        font.pixelSize : 23
+        font.variableAxes: {
+        "FILL": 1.0,
+        "wght": 500,
+        "GRAD": 200,
+        "opsz": 16
+        }
+
+
+        MouseArea {
+            anchors.fill: parent
+
+            onClicked: {
+                if (root.player?.canGoPrevious)
+                root.player.previous()
+            }
+        }
     }
 
+    Text {
+        text: "skip_next"
+        font.family: "Material Symbols Rounded"
+        color: "#ffffff"
+        x: 245
+        y: -5
+        font.pixelSize : 23
+        font.variableAxes: {
+        "FILL": 1.0,
+        "wght": 500,
+        "GRAD": 200,
+        "opsz": 16
+        }
+
+
+        MouseArea {
+            anchors.fill: parent
+
+            onClicked: {
+                if (root.player?.canGoNext)
+                root.player.next()
+            }
+        }
+    }
+
+    }
+    
 }
