@@ -27,7 +27,7 @@ Item {
         color: "#000000"
         font.family: "Material Symbols Rounded"
         font.pixelSize: 27
-        x: 20
+        x: 22
         y: 2
         font.variableAxes: {
        "FILL": 1,

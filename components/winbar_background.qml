@@ -144,6 +144,11 @@ PanelWindow {
                     x: 85
                     y: 25
                 }
+
+                Winbar_Youtube {
+                    x: -145
+                    y: 15
+                }
             }
 
            
@@ -239,7 +244,7 @@ PanelWindow {
                         }
                     
                     Winbar_Network {
-                        
+
                     }
                        
                     }
