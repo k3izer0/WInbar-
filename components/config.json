@@ -1,10 +1,10 @@
 {
-    "scheme": {
-        "workspace_dots": "#465447",
-        "workspace_indicator": "#A7D3A7",
-        "icons": "",
-        "background": "#0D130E",
-        "second_background": "#171F18",
-        "muted": "#BECABD"
-    }
+	"scheme":	{
+		"workspace_dots":	"#a08d86",
+		"workspace_indicator":	"#ffb59a",
+		"icons":	"#f1dfd9",
+		"background":	"#140c09",
+		"second_background":	"#231a16",
+		"muted":	"#d8c2bb"
+	}
 }
