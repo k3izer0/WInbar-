@@ -2,9 +2,34 @@ import Quickshell
 import Quickshell.Services.Mpris
 import QtQuick
 import QtQuick.Layouts
+import Quickshell.Io
 
 Item {
     id: root
+
+    FileView {
+        id: winuxIntegration
+
+        path: Quickshell.shellPath("config.json")
+        watchChanges: true
+        onFileChanged: reload()
+
+        JsonAdapter {
+            id: themes 
+
+            property JsonObject scheme: JsonObject {
+                property string workspace_dots: ""      //gon do fallback later
+                property string workspace_indicator: ""
+                property string icons: ""
+                property string background: ""
+                property string second_background: ""
+                property string muted: ""
+            }
+
+        }
+
+    }
+
 
     readonly property var player: Mpris.players.values.find(p => p.isPlaying) ?? Mpris.players.values[0] ?? null
 
@@ -23,7 +48,7 @@ Item {
         text: "headphones"
         x: -18
         y: 1 
-        color: "#bcd6ff"
+        color: themes.scheme.workspace_indicator
         font.family: "Material Symbols Rounded"
         font.pixelSize : 15
         font.variableAxes: {

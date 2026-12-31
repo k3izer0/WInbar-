@@ -1,15 +1,38 @@
 //author: k3izer0
 //license terms: MIT (visit the github repository for additional information)
 //credits: inspired by ilyamiros serpantinum shell top bar
-
 import QtQuick
 import Quickshell
 import QtQuick.Shapes
 import QtQuick.Shapes.DesignHelpers 6.11
 import Quickshell.Wayland
+import Quickshell.Io
 
 PanelWindow {
     
+   FileView {
+        id: winuxIntegration
+
+        path: Quickshell.shellPath("config.json")
+        watchChanges: true
+        onFileChanged: reload()
+
+        JsonAdapter {
+            id: themes 
+
+            property JsonObject scheme: JsonObject {
+                property string workspace_dots: ""      //gon do fallback later
+                property string workspace_indicator: ""
+                property string icons: ""
+                property string background: ""
+                property string second_background: ""
+                property string muted: ""
+            }
+
+        }
+
+    }
+
     WlrLayershell.namespace: "quickshell:winbar"
 
     anchors {
@@ -35,8 +58,7 @@ PanelWindow {
     topRightRadius: 0
     bottomLeftRadius: 17
     bottomRightRadius: 17
-    fillColor: "#CC040d0d"
-
+    fillColor: themes.scheme.background
     Rectangle {
         
         anchors.horizontalCenter: parent.horizontalCenter
@@ -57,7 +79,7 @@ PanelWindow {
                 height: 48
                 radius: 10
 
-                color: "#040d0d"
+                color: themes.scheme.second_background
                 
 
                 
@@ -75,7 +97,7 @@ PanelWindow {
                         "GRAD": 200,
                         "opsz": 16
                         }
-                        color: '#bcd6ff'
+                        color: themes.scheme.workspace_indicator
                         anchors.centerIn: parent
 
                         rotation: 0
@@ -107,7 +129,7 @@ PanelWindow {
                 width: 230
                 height: 48
                 radius: 10
-                color: "#040d0d"
+                color: themes.scheme.second_background
 
                 Winbar_Workspaces {
                     
@@ -118,7 +140,7 @@ PanelWindow {
                 width: 200
                 height: 48
                 radius: 10
-                color: "#040d0d"
+                color: themes.scheme.second_background
             }
         }
 
@@ -132,7 +154,7 @@ PanelWindow {
                 width: 380
                 height: 48
                 radius: 10
-                color: "#040d0d"
+                color: themes.scheme.second_background
 
                 Winbar_Clock {
 
@@ -166,7 +188,7 @@ PanelWindow {
                 width: 55
                 height: 48
                 radius: 12
-                color: "#040d0d"
+                color: themes.scheme.second_background
                 
             }
 
@@ -174,7 +196,7 @@ PanelWindow {
                 width: 350
                 height: 48
                 radius: 10
-                color: "#040d0d"
+                color: themes.scheme.second_background
                 
                 RectangleShape {
                     width: 90
@@ -191,8 +213,8 @@ PanelWindow {
                         x2: 90
                         y2: 37
 
-                        GradientStop { position: 0.0; color: '#bcd6ff'}
-                        GradientStop { position: 1.0; color: '#bcd6ff'}
+                        GradientStop { position: 0.0; color: themes.scheme.workspace_indicator}
+                        GradientStop { position: 1.0; color: themes.scheme.workspace_indicator}
                     }
 
                     Winbar_Battery {
@@ -216,8 +238,8 @@ PanelWindow {
                     x2: 90
                     y2: 37
 
-                    GradientStop { position: 0.0; color: '#bcd6ff' }
-                    GradientStop { position: 1.0; color: "#bcd6ff" }
+                    GradientStop { position: 0.0; color: themes.scheme.workspace_indicator }
+                    GradientStop { position: 1.0; color: themes.scheme.workspace_indicator }
 
                     }
 
@@ -240,7 +262,7 @@ PanelWindow {
                             x2: 65
                             y2: 37
 
-                            GradientStop { position: 0.0; color: '#bcd6ff' }
+                            GradientStop { position: 0.0; color: themes.scheme.workspace_indicator }
                             GradientStop { position: 1.0; color: "#d4ffffff"}
                         }
                     
@@ -280,7 +302,7 @@ PanelWindow {
                             x2: 65
                             y2: 37
 
-                            GradientStop { position: 0.0; color: '#bcd6ff' }
+                            GradientStop { position: 0.0; color: themes.scheme.workspace_indicator }
                             GradientStop { position: 1.0; color: '#d4ffffff'}
                         }
                         
