@@ -1,6 +1,6 @@
 # Winbar
 
-Winbar is a small bar at the top of your screen, inspired by [Serpanitnum Shell's](https://github.com/nunreasonable/quickshell-windows) bar.
+Winbar is a small bar at the top of your screen, inspired by [Serpanitnum Shell's](https://serpantinum.dev/) bar.
 
 ## Installation
 
